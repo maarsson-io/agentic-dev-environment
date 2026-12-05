@@ -18,6 +18,8 @@ Additional backups may be created after significant configuration changes or sys
 
 ## Restore a Backup
 
+Pause the Mutagen synchronization session before restoring the VM.
+
 1. Copy the backed-up `.utm` package to the desired location, decompressed if needed. Eg: `keka --cli 7z x "$HOME/Backup/UbuntuVM-2026-12-05.7z" -o"$HOME/Restore"`
 2. Open the package with UTM.
 3. Start the virtual machine.
