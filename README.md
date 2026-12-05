@@ -104,3 +104,4 @@ Core principles:
    - 5.5. [Configure Local LLMs](docs/configure_local_llm.md)
 6. **Maintenance**
    - 6.1. [Back Up and Restore the VM](docs/backup_restore.md)
+   - 6.2. [Basic Maintenance](docs/basic_maintenance.md)
