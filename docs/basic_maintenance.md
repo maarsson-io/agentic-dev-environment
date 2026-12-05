@@ -76,6 +76,29 @@ sudo apt autoremove
 
 Do not remove packages blindly. Review the proposed changes before confirming.
 
+## Update Go
+
+Go is installed independently of Ubuntu's package manager and must be updated separately.
+
+Check the currently installed version:
+
+```bash
+go version
+```
+
+Check for newer releases on the [official Go download page](https://go.dev/dl/).
+
+To install a newer version, follow the download, checksum verification, and installation steps described in [Install Go](install_go.md).
+
+Verify the updated version:
+
+```bash
+go version
+```
+
+> [!NOTE]
+> Updating Go does not update project dependencies. These should be managed separately through Go modules.
+
 ## Update Node.js
 
 Node.js is managed by NVM and must be updated separately from Ubuntu packages.
