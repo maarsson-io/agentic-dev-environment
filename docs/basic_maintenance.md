@@ -99,6 +99,27 @@ go version
 > [!NOTE]
 > Updating Go does not update project dependencies. These should be managed separately through Go modules.
 
+## Update Rust and Cargo
+
+Rust and Cargo are managed by rustup and must be updated separately from Ubuntu packages.
+
+Update the installed Rust toolchains and rustup itself:
+
+```bash
+rustup update
+```
+
+Verify the installed versions:
+
+```bash
+rustup --version
+rustc --version
+cargo --version
+```
+
+> [!NOTE]
+> Updating the Rust toolchain does not update project dependencies. These should be managed separately through Cargo.
+
 ## Update Node.js
 
 Node.js is managed by NVM and must be updated separately from Ubuntu packages.
