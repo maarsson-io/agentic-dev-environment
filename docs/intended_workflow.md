@@ -114,3 +114,13 @@ Once the work is complete and all intended changes have been committed or otherw
 > Mutagen synchronizes deletions in both directions. Removing a project from either side can delete its synchronized counterpart. Ensure that all required changes have been preserved before cleanup.
 
 The VM should retain only the projects and resources needed for ongoing work.
+
+---
+
+<table>
+  <tr>
+    <td></td>
+    <td align="center"><a href="../README.md#step-by-step-setup-instructions">Back to Table of Contents</a></td>
+    <td align="right"><a href="requirements.md">System Requirements &rarr;</a></td>
+  </tr>
+</table>

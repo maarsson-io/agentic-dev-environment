@@ -107,3 +107,13 @@ mutagen sync terminate vm-code
 
 > [!NOTE]
 > Mutagen can resume synchronization when the VM becomes available again. After restarting the VM, verify the session status before beginning development work.
+
+---
+
+<table>
+  <tr>
+    <td align="left"><a href="install_redis.md">&larr; Install Redis (Optional)</a></td>
+    <td align="center"><a href="../README.md#step-by-step-setup-instructions">Back to Table of Contents</a></td>
+    <td align="right"><a href="install_agent.md">Install AI Coding Agent &rarr;</a></td>
+  </tr>
+</table>

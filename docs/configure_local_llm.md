@@ -36,3 +36,13 @@ Start OMP and select an available Ollama model.
 
 > [!IMPORTANT]
 > The tunnel provides access to a specific host service, not a general-purpose security boundary. Enable it only when local inference is needed and close it afterward.
+
+---
+
+<table>
+  <tr>
+    <td align="left"><a href="configure_mcp.md">&larr; Configure MCP Integrations</a></td>
+    <td align="center"><a href="../README.md#step-by-step-setup-instructions">Back to Table of Contents</a></td>
+    <td align="right"><a href="backup_restore.md">Back Up and Restore the VM &rarr;</a></td>
+  </tr>
+</table>

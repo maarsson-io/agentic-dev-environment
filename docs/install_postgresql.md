@@ -101,3 +101,13 @@ DB_PASSWORD=UNIQUE_STRONG_PASSWORD
 Database management applications running on the macOS host can connect to PostgreSQL through an SSH tunnel using the existing VM SSH configuration.
 
 No additional UTM port forwarding or changes to PostgreSQL's network binding are required.
+
+---
+
+<table>
+  <tr>
+    <td align="left"><a href="install_mysql.md">&larr; Install MySQL (Optional)</a></td>
+    <td align="center"><a href="../README.md#step-by-step-setup-instructions">Back to Table of Contents</a></td>
+    <td align="right"><a href="install_redis.md">Install Redis (Optional) &rarr;</a></td>
+  </tr>
+</table>

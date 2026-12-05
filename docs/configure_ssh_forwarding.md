@@ -95,3 +95,13 @@ Once SSH access has been verified, the graphical display can be replaced with a 
    ```
 
 6. Verify that both the serial console and SSH access work.
+
+---
+
+<table>
+  <tr>
+    <td align="left"><a href="install_ubuntu.md">&larr; Install Ubuntu Server</a></td>
+    <td align="center"><a href="../README.md#step-by-step-setup-instructions">Back to Table of Contents</a></td>
+    <td align="right"><a href="configure_ssh.md">Configure SSH Authentication &rarr;</a></td>
+  </tr>
+</table>

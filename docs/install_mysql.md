@@ -146,3 +146,13 @@ mysql -u dev -p -h 127.0.0.1
 >
 > Project-specific database permissions reduce accidental cross-project access but do not provide complete isolation, particularly when the agent can execute commands with elevated privileges.
 
+
+---
+
+<table>
+  <tr>
+    <td align="left"><a href="install_nodejs.md">&larr; Install Node.js (Optional)</a></td>
+    <td align="center"><a href="../README.md#step-by-step-setup-instructions">Back to Table of Contents</a></td>
+    <td align="right"><a href="install_postgresql.md">Install PostgreSQL (Optional) &rarr;</a></td>
+  </tr>
+</table>

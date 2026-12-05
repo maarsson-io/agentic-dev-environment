@@ -37,3 +37,13 @@ The `100.64.0.2:53` DNS exception is specific to the tested NordVPN configuratio
 > LuLu rules are an additional restriction, not a complete VM isolation boundary. Their effectiveness depends on how LuLu evaluates overlapping rules and how QEMU forwards guest traffic.
 >
 > Verify network access and restrictions after installation. Do not assume that the presence of these rules proves that private networks are inaccessible.
+
+---
+
+<table>
+  <tr>
+    <td align="left"><a href="install_mutagen.md">&larr; Install Mutagen</a></td>
+    <td align="center"><a href="../README.md#step-by-step-setup-instructions">Back to Table of Contents</a></td>
+    <td align="right"><a href="download_ubuntu.md">Download Ubuntu Server &rarr;</a></td>
+  </tr>
+</table>

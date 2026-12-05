@@ -24,3 +24,13 @@ Open UTM and create a new virtual machine using the following settings:
 |---|---|---|
 | QEMU | Use Hypervisor | Enabled |
 | Network | Network Mode | Emulated VLAN |
+
+---
+
+<table>
+  <tr>
+    <td align="left"><a href="download_ubuntu.md">&larr; Download Ubuntu Server</a></td>
+    <td align="center"><a href="../README.md#step-by-step-setup-instructions">Back to Table of Contents</a></td>
+    <td align="right"><a href="install_ubuntu.md">Install Ubuntu Server &rarr;</a></td>
+  </tr>
+</table>

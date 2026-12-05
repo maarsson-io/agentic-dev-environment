@@ -54,3 +54,13 @@ rm "go${GO_VERSION}.linux-arm64.tar.gz"
 
 > [!NOTE]
 > Go does not require a specific database system. Database drivers and other project-specific dependencies are managed through Go modules.
+
+---
+
+<table>
+  <tr>
+    <td align="left"><a href="install_php_composer.md">&larr; Install PHP and Composer (Optional)</a></td>
+    <td align="center"><a href="../README.md#step-by-step-setup-instructions">Back to Table of Contents</a></td>
+    <td align="right"><a href="install_rust_cargo.md">Install Rust and Cargo (Optional) &rarr;</a></td>
+  </tr>
+</table>

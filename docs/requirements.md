@@ -16,3 +16,13 @@ Optional, for network hardening:
 - [NordVPN](https://nordvpn.com/) for host-level VPN connectivity
 
 The instructions focus on a single-developer workflow and avoid unnecessary infrastructure or automation.
+
+---
+
+<table>
+  <tr>
+    <td align="left"><a href="intended_workflow.md">&larr; Intended Workflow</a></td>
+    <td align="center"><a href="../README.md#step-by-step-setup-instructions">Back to Table of Contents</a></td>
+    <td align="right"><a href="install_utm.md">Install UTM &rarr;</a></td>
+  </tr>
+</table>

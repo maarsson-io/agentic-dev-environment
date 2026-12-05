@@ -14,3 +14,13 @@ Recommended installation choices:
 - Do not install optional server snaps unless needed.
 
 After installation, remove the installation ISO from the virtual drive and reboot.
+
+---
+
+<table>
+  <tr>
+    <td align="left"><a href="create_vm.md">&larr; Create the Virtual Machine</a></td>
+    <td align="center"><a href="../README.md#step-by-step-setup-instructions">Back to Table of Contents</a></td>
+    <td align="right"><a href="configure_ssh_forwarding.md">Configure SSH Port Forwarding &rarr;</a></td>
+  </tr>
+</table>

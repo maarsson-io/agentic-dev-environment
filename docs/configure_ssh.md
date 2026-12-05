@@ -106,3 +106,13 @@ Keep the existing SSH session open and verify that a new connection from the mac
 ```bash
 ssh -o PasswordAuthentication=no -o KbdInteractiveAuthentication=no uvm
 ```
+
+---
+
+<table>
+  <tr>
+    <td align="left"><a href="configure_ssh_forwarding.md">&larr; Configure SSH Port Forwarding</a></td>
+    <td align="center"><a href="../README.md#step-by-step-setup-instructions">Back to Table of Contents</a></td>
+    <td align="right"><a href="verify_network_isolation.md">Verify Network Isolation &rarr;</a></td>
+  </tr>
+</table>

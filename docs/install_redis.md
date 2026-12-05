@@ -36,3 +36,13 @@ Redis should listen only on the VM's loopback interfaces, typically `127.0.0.1:6
 
 > [!IMPORTANT]
 > Redis must not be exposed to external networks. Keep it accessible only from within the VM. No UTM port forwarding is required.
+
+---
+
+<table>
+  <tr>
+    <td align="left"><a href="install_postgresql.md">&larr; Install PostgreSQL (Optional)</a></td>
+    <td align="center"><a href="../README.md#step-by-step-setup-instructions">Back to Table of Contents</a></td>
+    <td align="right"><a href="configure_mutagen.md">Configure File Synchronization &rarr;</a></td>
+  </tr>
+</table>

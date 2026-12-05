@@ -23,3 +23,13 @@ MCP servers extend the agent's capabilities and should be treated as potentially
 Consult the documentation of the chosen MCP server and the AI coding agent for installation and configuration instructions.
 
 Verify the integration's permissions and behavior in a non-sensitive environment before using it with real projects.
+
+---
+
+<table>
+  <tr>
+    <td align="left"><a href="install_agent.md">&larr; Install AI Coding Agent</a></td>
+    <td align="center"><a href="../README.md#step-by-step-setup-instructions">Back to Table of Contents</a></td>
+    <td align="right"><a href="configure_local_llm.md">Configure Local LLMs &rarr;</a></td>
+  </tr>
+</table>

@@ -67,3 +67,13 @@ php -m
 
 > [!NOTE]
 > The PHP version used inside the VM does not have to match the production environment, but matching versions reduces the risk of compatibility differences. Verify each project's PHP and extension requirements before running its dependencies.
+
+---
+
+<table>
+  <tr>
+    <td align="left"><a href="install_dev_tools.md">&larr; Install Essential Development Tools</a></td>
+    <td align="center"><a href="../README.md#step-by-step-setup-instructions">Back to Table of Contents</a></td>
+    <td align="right"><a href="install_go.md">Install Go (Optional) &rarr;</a></td>
+  </tr>
+</table>

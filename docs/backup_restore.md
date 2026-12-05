@@ -36,3 +36,13 @@ Avoid running the original and restored virtual machines simultaneously if they 
 
 > [!WARNING]
 > Mutagen synchronization is not a backup mechanism. Restoring an older VM may introduce synchronization conflicts or propagate outdated files. Pause synchronization before restoring a VM and review both sides before resuming.
+
+---
+
+<table>
+  <tr>
+    <td align="left"><a href="configure_local_llm.md">&larr; Configure Local LLMs</a></td>
+    <td align="center"><a href="../README.md#step-by-step-setup-instructions">Back to Table of Contents</a></td>
+    <td align="right"><a href="basic_maintenance.md">Basic Maintenance &rarr;</a></td>
+  </tr>
+</table>

@@ -26,3 +26,13 @@ git --version
 
 > [!IMPORTANT]
 > Git is installed for local repository operations required by development tools. Commits, pushes, and pull requests remain under human control and are performed on the macOS host.
+
+---
+
+<table>
+  <tr>
+    <td align="left"><a href="verify_network_isolation.md">&larr; Verify Network Isolation</a></td>
+    <td align="center"><a href="../README.md#step-by-step-setup-instructions">Back to Table of Contents</a></td>
+    <td align="right"><a href="install_php_composer.md">Install PHP and Composer (Optional) &rarr;</a></td>
+  </tr>
+</table>

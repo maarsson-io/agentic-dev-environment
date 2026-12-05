@@ -65,3 +65,13 @@ Verify that:
 - Review changes on the macOS host before committing or publishing them.
 - Do not assume that VM isolation prevents all network access or data exfiltration.
 - Only expose projects and resources intentionally required for development.
+
+---
+
+<table>
+  <tr>
+    <td align="left"><a href="configure_mutagen.md">&larr; Configure File Synchronization</a></td>
+    <td align="center"><a href="../README.md#step-by-step-setup-instructions">Back to Table of Contents</a></td>
+    <td align="right"><a href="configure_mcp.md">Configure MCP Integrations &rarr;</a></td>
+  </tr>
+</table>

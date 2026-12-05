@@ -173,3 +173,13 @@ After completing maintenance, verify that:
 - OMP starts and operates as expected.
 
 Remove temporary maintenance snapshots once the environment has been verified.
+
+---
+
+<table>
+  <tr>
+    <td align="left"><a href="backup_restore.md">&larr; Back Up and Restore the VM</a></td>
+    <td align="center"><a href="../README.md#step-by-step-setup-instructions">Back to Table of Contents</a></td>
+    <td></td>
+  </tr>
+</table>
