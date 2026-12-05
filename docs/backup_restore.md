@@ -6,8 +6,8 @@ Creating a backup of the configured virtual machine allows the development envir
 
 1. Shut down the Ubuntu VM completely: `utmctl stop UbuntuVM`
 2. Check status: `utmctl status UbuntuVM`
-2. Reveal the virtual machine's `.utm` package in Finder. (In UTM GUI app, right-click the virtual machine in the sidebar and select Show in Finder.) By default it should be in the `~/Library/Containers/com.utmapp.UTM/Data/Documents/`.
-3. Copy the entire package to a dedicated backup location, optionally compressed. Eg: `keka --cli 7z -mx=5 "$HOME/Backup/UbuntuVM-$(date +%F).7z" "/path/to/UbuntuVM.utm"`
+3. Reveal the virtual machine's `.utm` package in Finder. (In UTM GUI app, right-click the virtual machine in the sidebar and select Show in Finder.) By default it should be in the `~/Library/Containers/com.utmapp.UTM/Data/Documents/`.
+4. Copy the entire package to a dedicated backup location, optionally compressed. Eg: `keka --cli 7z -mx=5 "$HOME/Backup/UbuntuVM-$(date +%F).7z" "/path/to/UbuntuVM.utm"`
 
 It is recommended to create a baseline backup after completing the initial setup, preferably before adding any projects or sensitive credentials.
 
