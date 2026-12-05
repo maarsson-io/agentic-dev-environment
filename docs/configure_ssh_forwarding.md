@@ -32,7 +32,8 @@ Expected output:
 ```text
 active
 ```
-### Enable SSH service
+
+## Enable SSH service
 
 If the SSH service reports `inactive`, start it and enable automatic startup:
 
