@@ -102,3 +102,5 @@ Core principles:
    - 5.3. [Install AI Coding Agent](docs/install_agent.md)
    - 5.4. [Configure MCP Integrations](docs/configure_mcp.md)
    - 5.5. [Configure Local LLMs](docs/configure_local_llm.md)
+6. **Maintenance**
+   - 6.1. [Back Up and Restore the VM](docs/backup_restore.md)
