@@ -6,7 +6,7 @@ A reproducible setup guide for an isolated AI-assisted development environment.
 
 Run AI coding agents in an isolated environment while keeping source code review, Git operations, and access to sensitive resources under human control.
 
-This setup is primarily designed for **Laravel/PHP development with MySQL and Node.js**, reflecting the technology stack used in my own projects. The underlying architecture can be adapted to other development environments.
+This setup supports multiple development stacks, including **PHP, Go, Rust, and Node.js**, with optional MySQL, PostgreSQL, and Redis services. Development tools and database systems can be installed selectively according to project requirements.
 
 > [!IMPORTANT]
 > **This setup does not aim for absolute isolation.** Instead, it seeks a practical balance between security and usability for solo developers and small teams. The VM shares the host's physical hardware, and file synchronization intentionally allows changes made inside the VM to propagate to the host.
@@ -35,8 +35,8 @@ flowchart LR
         SSH["SSH Server"]
         CODE["~/Code"]
         OMP["Oh My Pi"]
-        DEV["PHP / Composer / Node.js"]
-        DB["MySQL / Redis"]
+        DEV["PHP / Composer / Go / Rust / Cargo / Node.js"]
+        DB["MySQL / PostgreSQL / Redis"]
         MCP["MCP Integrations"]
         SSH --- CODE
         OMP --> CODE
